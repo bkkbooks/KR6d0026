@@ -8,7 +8,7 @@ body:
   hash: sha256:57045f196a580b367401a2b7f94b30ac7439b17afa964fa83784c4276dfebf0c
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 妙法蓮華經玄贊卷第一本, id: KR6d0026_T_001a-juan-start, juan_n: 001a, jhead: 妙法蓮華經玄贊卷第一本}
-  - {type: 品, offset: 8, content: 序品, id: KR6d0026_T_001a-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 8, content: 序品, id: KR6d0026_T_001a-mulu-1, level: '1', mulu_type: 品}
   - {type: 'cbeta:mulu', offset: 8, content: '1', id: KR6d0026_T_001a-mulu-2, level: '2'}
   - {type: 'cbeta:juan-end', offset: 14126, content: 法華玄贊卷第一本, id: KR6d0026_T_001a-juan-end, juan_n: 001a, jhead: 法華玄贊卷第一本}
 metadata:
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T34/T34n1723.xml
     old_id: T34n1723
-hash: sha256:d138092f198e621a4dfd876bff51b282546b436bd6c1eb665c058aa79cef1632
+hash: sha256:5c063e4ef88836ffcfa7e2f0b50be08ce4fc67cc1fe99f4bb38e12d5801ddc2f

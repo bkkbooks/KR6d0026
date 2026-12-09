@@ -8,9 +8,9 @@ body:
   hash: sha256:6b802ef1210b6d7b99783807cc025dfd2fc631a7b675a17314403cb871ea0d82
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 妙法蓮華經玄贊卷第九末, id: KR6d0026_T_009b-juan-start, juan_n: 009b, jhead: 妙法蓮華經玄贊卷第九末}
-  - {type: 品, offset: 4, content: 從地涌出品, id: KR6d0026_T_009b-mulu-1, level: '1'}
-  - {type: 品, offset: 3160, content: 壽量品, id: KR6d0026_T_009b-mulu-2, level: '1'}
-  - {type: 品, offset: 10265, content: 分別功德品, id: KR6d0026_T_009b-mulu-3, level: '1'}
+  - {type: 'cbeta:mulu', offset: 4, content: 從地涌出品, id: KR6d0026_T_009b-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 3160, content: 壽量品, id: KR6d0026_T_009b-mulu-2, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 10265, content: 分別功德品, id: KR6d0026_T_009b-mulu-3, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 13562, content: 法華玄讚卷第九末, id: KR6d0026_T_009b-juan-end, juan_n: 009b, jhead: 法華玄讚卷第九末}
 metadata:
   title: 妙法蓮華經玄贊
@@ -20,4 +20,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T34/T34n1723.xml
     old_id: T34n1723
-hash: sha256:60b12621faa012eaeaef4f3cae1ad25a9874e1b088d7af0df9c167d49b81637f
+hash: sha256:37fa931ae09c14fad19cad63bd8262994361eddedd4ff546ead3cf735540455b

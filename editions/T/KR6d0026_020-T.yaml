@@ -8,12 +8,12 @@ body:
   hash: sha256:43071e38cd7996561e373025329f2c2257c743796f7c22968d3bd8bfba0e00ec
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 妙法蓮華經玄贊卷第十本, id: KR6d0026_T_010a-juan-start, juan_n: 010a, jhead: 妙法蓮華經玄贊卷第十本}
-  - {type: 品, offset: 6, content: 隨喜功德品, id: KR6d0026_T_010a-mulu-1, level: '1'}
-  - {type: 品, offset: 1237, content: 法師功德品, id: KR6d0026_T_010a-mulu-2, level: '1'}
-  - {type: 品, offset: 4333, content: 常不輕菩薩品, id: KR6d0026_T_010a-mulu-3, level: '1'}
-  - {type: 品, offset: 6612, content: 如來神力品, id: KR6d0026_T_010a-mulu-4, level: '1'}
-  - {type: 品, offset: 8601, content: 囑累品, id: KR6d0026_T_010a-mulu-5, level: '1'}
-  - {type: 品, offset: 9931, content: 藥王菩薩本事品, id: KR6d0026_T_010a-mulu-6, level: '1'}
+  - {type: 'cbeta:mulu', offset: 6, content: 隨喜功德品, id: KR6d0026_T_010a-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 1237, content: 法師功德品, id: KR6d0026_T_010a-mulu-2, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 4333, content: 常不輕菩薩品, id: KR6d0026_T_010a-mulu-3, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 6612, content: 如來神力品, id: KR6d0026_T_010a-mulu-4, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 8601, content: 囑累品, id: KR6d0026_T_010a-mulu-5, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 9931, content: 藥王菩薩本事品, id: KR6d0026_T_010a-mulu-6, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 12282, content: 法華玄贊卷第十本, id: KR6d0026_T_010a-juan-end, juan_n: 010a, jhead: 法華玄贊卷第十本}
 metadata:
   title: 妙法蓮華經玄贊
@@ -23,4 +23,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T34/T34n1723.xml
     old_id: T34n1723
-hash: sha256:4c3970786cf2c9d41232151645ace496f64dec20e3ef349eb4761192d76e6e9d
+hash: sha256:a90235b740daacd7cfba0c488975598e705acac9b60c0e07714ec7024ea05feb

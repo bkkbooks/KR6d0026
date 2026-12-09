@@ -8,11 +8,11 @@ body:
   hash: sha256:9734670f46417d8261f614191e288b582265e33272ba24ab1d3efdbbc92ccc97
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 妙法蓮華經玄贊卷第十末, id: KR6d0026_T_010b-juan-start, juan_n: 010b, jhead: 妙法蓮華經玄贊卷第十末}
-  - {type: 品, offset: 8, content: 妙音菩薩品, id: KR6d0026_T_010b-mulu-1, level: '1'}
-  - {type: 品, offset: 1716, content: 觀世音普門品, id: KR6d0026_T_010b-mulu-2, level: '1'}
-  - {type: 品, offset: 6574, content: 陀羅尼品, id: KR6d0026_T_010b-mulu-3, level: '1'}
-  - {type: 品, offset: 7006, content: 妙莊嚴王本事品, id: KR6d0026_T_010b-mulu-4, level: '1'}
-  - {type: 品, offset: 9161, content: 普賢菩薩勸發品, id: KR6d0026_T_010b-mulu-5, level: '1'}
+  - {type: 'cbeta:mulu', offset: 8, content: 妙音菩薩品, id: KR6d0026_T_010b-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 1716, content: 觀世音普門品, id: KR6d0026_T_010b-mulu-2, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 6574, content: 陀羅尼品, id: KR6d0026_T_010b-mulu-3, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 7006, content: 妙莊嚴王本事品, id: KR6d0026_T_010b-mulu-4, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 9161, content: 普賢菩薩勸發品, id: KR6d0026_T_010b-mulu-5, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 12150, content: 妙法蓮華經玄贊卷第十, id: KR6d0026_T_010b-juan-end, juan_n: 010b, jhead: 妙法蓮華經玄贊卷第十}
 metadata:
   title: 妙法蓮華經玄贊
@@ -22,4 +22,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T34/T34n1723.xml
     old_id: T34n1723
-hash: sha256:ba1c97707c23931485a86b2936cfbd3ead9bd51802e6f1d7d9ddb3ce428c3eca
+hash: sha256:be836474f85d1317ed55bcb765957b3a6994aec6ad14595272c5752c8d5d28c3

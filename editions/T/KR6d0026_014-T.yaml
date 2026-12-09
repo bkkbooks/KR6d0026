@@ -8,8 +8,8 @@ body:
   hash: sha256:485521b7191b37b7ca573c1ba18b976d546533b18fdf45fc362956a0683f8636
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 妙法蓮華經玄贊卷第七本, id: KR6d0026_T_007a-juan-start, juan_n: 007a, jhead: 妙法蓮華經玄贊卷第七本}
-  - {type: 品, offset: 3721, content: 藥草喻品, id: KR6d0026_T_007a-mulu-1, level: '1'}
-  - {type: 品, offset: 11801, content: 授記品, id: KR6d0026_T_007a-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 3721, content: 藥草喻品, id: KR6d0026_T_007a-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 11801, content: 授記品, id: KR6d0026_T_007a-mulu-2, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 14970, content: 妙法蓮華經玄贊卷第七本, id: KR6d0026_T_007a-juan-end, juan_n: 007a, jhead: 妙法蓮華經玄贊卷第七本}
 metadata:
   title: 妙法蓮華經玄贊
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T34/T34n1723.xml
     old_id: T34n1723
-hash: sha256:ce289ec512428c266086606cd1a8a51ac8e5312a5f887304c79a8a7aeef7539e
+hash: sha256:ec9e085f4ee490b4a8e3a60813d67f9ca9a82e46333896df618fa543c2b96b63

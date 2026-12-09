@@ -8,7 +8,7 @@ body:
   hash: sha256:da91ec8d9a6972a5af0fa8506bd65dcd6eab2f9635954848719dc1d0fb0bde68
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 妙法蓮華經玄贊卷第六末, id: KR6d0026_T_006b-juan-start, juan_n: 006b, jhead: 妙法蓮華經玄贊卷第六末}
-  - {type: 品, offset: 4, content: 信解品, id: KR6d0026_T_006b-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 4, content: 信解品, id: KR6d0026_T_006b-mulu-1, level: '1', mulu_type: 品}
   - {type: 'cbeta:mulu', offset: 4, content: '1', id: KR6d0026_T_006b-mulu-2, level: '2'}
   - {type: 'cbeta:juan-end', offset: 10383, content: 法華經玄贊卷第六末, id: KR6d0026_T_006b-juan-end, juan_n: 006b, jhead: 法華經玄贊卷第六末}
 metadata:
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T34/T34n1723.xml
     old_id: T34n1723
-hash: sha256:ce263c58c7759c60ea014395eac1eb1ff6d03bfe71c324c34e59cc9cd72cd576
+hash: sha256:802c89cbe338d49f281656cca9b70bbedda708f7ead219bc56b9770c1b5d0901

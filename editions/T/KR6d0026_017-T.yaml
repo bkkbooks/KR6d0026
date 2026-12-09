@@ -8,8 +8,8 @@ body:
   hash: sha256:76f6ba8f72dbd4d7f399683d5bcdf8401035ad819f4b131d610b0d37cdb348cb
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 妙法蓮華經玄贊卷第八末, id: KR6d0026_T_008b-juan-start, juan_n: 008b, jhead: 妙法蓮華經玄贊卷第八末}
-  - {type: 品, offset: 4, content: 法師品, id: KR6d0026_T_008b-mulu-1, level: '1'}
-  - {type: 品, offset: 5749, content: 見寶塔品, id: KR6d0026_T_008b-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 4, content: 法師品, id: KR6d0026_T_008b-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 5749, content: 見寶塔品, id: KR6d0026_T_008b-mulu-2, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 10940, content: 法華經玄贊卷第八末, id: KR6d0026_T_008b-juan-end, juan_n: 008b, jhead: 法華經玄贊卷第八末}
 metadata:
   title: 妙法蓮華經玄贊
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T34/T34n1723.xml
     old_id: T34n1723
-hash: sha256:d5b1e2638532748d501ce87d1f38eb730c3d2a2345e6d37246c0f22ec3b3a425
+hash: sha256:dddd97b2cc2d48ac6e6a5f4a107be52c25f7d4d59da154b2a1f19c00a31f686d

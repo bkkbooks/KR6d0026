@@ -8,7 +8,7 @@ body:
   hash: sha256:b40187dba4eee6075fa5e457aa7d18042df02ec9065bff73468efc32ae0c8191
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 妙法蓮華經玄贊卷第七末, id: KR6d0026_T_007b-juan-start, juan_n: 007b, jhead: 妙法蓮華經玄贊卷第七末}
-  - {type: 品, offset: 4, content: 化城喻品, id: KR6d0026_T_007b-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 4, content: 化城喻品, id: KR6d0026_T_007b-mulu-1, level: '1', mulu_type: 品}
   - {type: 'cbeta:mulu', offset: 4, content: '1', id: KR6d0026_T_007b-mulu-2, level: '2'}
   - {type: 'cbeta:juan-end', offset: 12561, content: 法華經玄贊卷第七末, id: KR6d0026_T_007b-juan-end, juan_n: 007b, jhead: 法華經玄贊卷第七末}
 metadata:
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T34/T34n1723.xml
     old_id: T34n1723
-hash: sha256:521b158e9fbfe406065d1b9f7511b1f2be8fb497e78d749364c8063794524f2f
+hash: sha256:6781dfb7491ba3e39c70736782ef58196656d65b44f3352c997eecaeca48200a
